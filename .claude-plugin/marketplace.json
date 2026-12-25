@@ -1,0 +1,15 @@
+{
+  "name": "atomos-technologies",
+  "description": "Open-source skills from Atomos Technologies",
+  "owner": {
+    "name": "Atomos Technologies",
+    "email": "care@atomostechnologies.com"
+  },
+  "plugins": [
+    {
+      "name": "linkedin-skills",
+      "source": "./",
+      "description": "Atomos LinkedIn Skills: twelve skills for posts, hooks, comments, replies, profile, planning, scheduling, AI-tell checks and autopilot publishing of approved posts."
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "linkedin-skills",
+  "version": "1.1.0",
+  "description": "Atomos LinkedIn Skills: twelve skills for LinkedIn that work in Claude, ChatGPT, Gemini, DeepSeek and any agent that reads SKILL.md. Write posts and hooks, comment and reply, fix your profile, plan and schedule, check drafts for AI tells, and publish approved posts on autopilot through LinkedIn's own API.",
+  "author": {
+    "name": "Atomos Technologies",
+    "email": "care@atomostechnologies.com",
+    "url": "https://atomostechnologies.com"
+  },
+  "homepage": "https://atomostechnologies-com.github.io/linkedin-skills/",
+  "repository": "https://github.com/atomostechnologies-com/linkedin-skills",
+  "license": "MIT",
+  "keywords": [
+    "linkedin",
+    "writing",
+    "content",
+    "social-media",
+    "skills",
+    "agent-skills",
+    "atomos-technologies"
+  ]
+}
