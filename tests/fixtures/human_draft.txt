@@ -1,0 +1,7 @@
+We cut our onboarding from 14 screens to 3 in March. Sign-ups went down 9%.
+
+It took me two weeks to work out why. The old flow asked for a phone number on screen 6, and people who got that far were already committed. The new one asks on screen 1, and a third of visitors leave right there.
+
+So we moved the phone number to after the first project is created. Sign-ups are back to where they were, and support tickets about "where do I start" have dropped from about forty a week to twelve.
+
+If you're shortening a flow, check which question you moved to the front.

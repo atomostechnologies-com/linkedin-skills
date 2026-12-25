@@ -1,0 +1,36 @@
+# Atomos LinkedIn Skills
+
+> Twelve free, open-source skills for LinkedIn, made by Atomos Technologies (https://atomostechnologies.com), a software and AI engineering company in Kolkata, India. They work in Claude, ChatGPT, Gemini, DeepSeek and any agent that reads SKILL.md folders. MIT licence.
+
+The skills write posts and openings, draft comments and replies, rewrite a profile, plan and schedule content, find who to engage with, and check drafts for patterns that read as machine-written. The autopilot skill publishes posts the person has approved, at the times they chose, through LinkedIn's official API. Nothing drives the LinkedIn website, and comments and messages are always sent by the person.
+
+## Get the skills
+
+- [All twelve in one Markdown file](https://atomostechnologies-com.github.io/linkedin-skills/downloads/atomos-linkedin-skills-all-in-one.md): attach to a chat with any assistant
+- [Plugin ZIP for Claude](https://atomostechnologies-com.github.io/linkedin-skills/downloads/atomos-linkedin-skills-plugin.zip)
+- [Source repository](https://github.com/atomostechnologies-com/linkedin-skills): `skills/` holds one folder per skill in the Agent Skills layout
+- Per-skill downloads: `downloads/<name>.zip` (Claude, ChatGPT), `downloads/gemini/<name>.zip` (Gemini), `downloads/one-file/<name>.md` (DeepSeek chat and any other assistant)
+- DeepSeek Harness and other coding agents: `npx skills add atomostechnologies-com/linkedin-skills`
+
+## The skills
+
+- atomos-linkedin-post-writer: a post from notes, in the person's voice
+- atomos-linkedin-hook-generator: eight honest openings, ranked
+- atomos-linkedin-humanizer: rewrites AI-sounding text and asks for missing facts
+- atomos-linkedin-ai-tell-checker: what reads as machine-written, line by line
+- atomos-linkedin-post-reviewer: an editor's review and a verdict before publishing
+- atomos-linkedin-autopilot: publishes approved posts on a schedule through LinkedIn's API
+- atomos-linkedin-post-scheduler: posting slots across time zones
+- atomos-linkedin-comment-writer: comments that add something
+- atomos-linkedin-reply-assistant: replies to comments on the person's own post
+- atomos-linkedin-content-planner: pillars, a four-week calendar, an idea bank
+- atomos-linkedin-profile-optimizer: headline, About and Experience for the visitor they want
+- atomos-linkedin-engagement-finder: who is worth their time, and searches to run by hand
+
+## Tools
+
+- [Draft checker](https://atomostechnologies-com.github.io/linkedin-skills/#check): runs in the browser; nothing pasted leaves the page
+
+## Contact
+
+- Atomos Technologies: https://atomostechnologies.com, care@atomostechnologies.com
